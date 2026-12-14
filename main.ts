@@ -6,5 +6,6 @@ const recipe = [
   "Shake 30 seconds, rest in a dark bottle 7 days, shaking daily; top with 5 ml distilled water, rest 2 more days, then decant into a spray bottle.",
   "Patch-test first; keep away from flame and eyes. Bright citrus, soft rose-jasmine heart, warm musky base — one spray per wrist, never rub."
 ].join(" ");
-writeFileSync(`${out}/entry.txt`, recipe);
+writeFileSync(`${out}/entry.txt`, recipe + "\n", "utf8");
 console.log(recipe);
+console.log("Perfume ready.");
